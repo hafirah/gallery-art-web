@@ -44,7 +44,7 @@ git clone https://github.com/hafirah/gallery-art-web.git
 cd gallery-art-web
 ```
 
-3. Buka file `index.html` menggunakan browser atau jalankan menggunakan **Live Server** di Visual Studio Code.
+3. Buka file `index.jsp` menggunakan browser atau jalankan menggunakan **Live Server** di Visual Studio Code.
 ## 📸 Tampilan Website
 
 Tambahkan screenshot website pada bagian ini agar pengunjung dapat melihat tampilan aplikasi.
